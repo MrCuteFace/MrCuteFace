@@ -6,7 +6,7 @@ Games I've built in Unity and the browser, with AI-assisted development (Claude 
 |---|---|---|
 | [MAGEBLADE](https://github.com/MrCuteFace/mageblade) | 3D arena action-roguelite in Unity 6: sword combos build mana, spells spend it. Waves, 32 boons, a boss, meta-progression | [Windows build](https://github.com/MrCuteFace/mageblade/releases/latest) |
 | [Stateless](https://github.com/MrCuteFace/stateless) | 3D puzzle-platformer in Unity 6: switch between solid, liquid and gas to get through 5 chambers. ~40 automated PlayMode tests | [Windows build](https://github.com/MrCuteFace/stateless/releases/latest) |
-| [Laser Logic](https://github.com/MrCuteFace/laser-logic) | First-person laser puzzle in the browser (Three.js + TypeScript), props made with an AI text-to-3D pipeline | [Play in browser](https://mrcuteface.github.io/laser-logic/) |
+| [Laser Lab](https://github.com/MrCuteFace/laser-logic) | First-person laser puzzle in the browser (Three.js + TypeScript), props made with an AI text-to-3D pipeline | [Play in browser](https://mrcuteface.github.io/laser-logic/) |
 | [AI Tag](https://github.com/MrCuteFace/AI-Tag) | Agents learning to play tag through reinforcement learning (Unity ML-Agents) | |
 
 ## Work projects
